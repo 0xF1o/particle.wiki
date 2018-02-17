@@ -15,15 +15,29 @@ git clone https://github.com/piccaso/particle.git particle && cd $_
 ```
 
 ### Run setup (once)
-this is only required after a clean checkout or if the dependencies change
+This is only required after a clean checkout or if the dependencies change.  
+It will take some time...
 ```sh
 docker run --rm -it -v $PWD:/src 0xff/particle bash -c 'npm install && npm run setup'
 ```
 
+### Start particle/patternlab
+This will make your whole project world-writeable and expose a nodejs (eww...) based server on a public port.  
+Make sure you understand the implications!
+```sh
+docker run -d --name particle-dev -v $PWD:/src -p 10080:8080 0xff/particle bash -c 'chmod -R a+rw /src && npm start'
+```
+
+### Have a squiz!
+You may now navigate to http://localhost:10080
+
 ### Build!
 something fancy :)  
+if your changes are not picked up kill the container: `docker rm -f particle-dev` and go back 2 steps (to Start particle...)
 
-### Start particle/patternlab
+### Compile
+When your done you can ask npm to vomit a build into `~/dist`
 ```sh
-docker run --rm -it -v $PWD:/src -p 10080:8080 0xff/particle bash -c 'chmod -R a+rw /src && npm start'
+docker exec -it particle-dev npm start compile:pl
 ```
+from there you can take the html (or twig) files and build something light that does not have infinite depth dependency tree.
