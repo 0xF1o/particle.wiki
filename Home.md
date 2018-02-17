@@ -52,3 +52,10 @@ When your done you can make particle vomit a build into `~/dist`
 docker exec -it particle-dev 'npm run compile:pl'
 ```
 from there you can take the html (or twig) files and build something light that does not have infinite depth dependency tree.
+
+### Brag
+```sh
+echo 'acolono:$apr1$p4zRxajK$UbYgYaGpwt9Qpec64JLVK1' > .htpasswd
+docker build -t particle-static -f Dockerfile.static .
+docker run -d -p 10500:80 particle-static
+```
