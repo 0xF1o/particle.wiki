@@ -49,6 +49,6 @@ If you don't know where to start, RTFM:
 ### Compile
 When your done you can make particle vomit a build into `~/dist`
 ```sh
-docker exec -it particle-dev 'npm run compile:pl && npm webpack:pl'
+docker exec -it particle-dev 'npm run compile:pl'
 ```
 from there you can take the html (or twig) files and build something light that does not have infinite depth dependency tree.
