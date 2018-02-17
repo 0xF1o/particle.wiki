@@ -33,7 +33,18 @@ You may now navigate to http://localhost:10080
 
 ### Build!
 something fancy :)  
-if your changes are not picked up kill the container: `docker rm -f particle-dev` and go back 2 steps (to Start particle...)
+if your changes are not picked up kill the container: 
+```sh
+docker rm -f particle-dev
+``` 
+And go back 2 steps (to Start particle...).
+If you don't know where to start, RTFM:
+- [phase2 frontend docs](https://phase2.github.io/frontend-docs/)
+- [twig templates](https://twig.symfony.com/doc/2.x/templates.html)
+- [patternlab docs](http://patternlab.io/docs/)
+- [libsass](http://sass-lang.com/guide)
+
+... some of them are really **F**ine
 
 ### Compile
 When your done you can ask npm to vomit a build into `~/dist`
