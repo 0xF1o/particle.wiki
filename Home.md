@@ -1,3 +1,4 @@
+## Basics
 ### Prerequisites
 - [git](https://help.github.com/articles/set-up-git/)
 - [docker](https://get.docker.com/)
@@ -38,14 +39,15 @@ if your changes are not picked up kill the container:
 docker rm -f particle-dev
 ``` 
 And restart it (go back 2 steps to: _Start particle..._).  
-# If you don't know where to start, RTFM:
+
+### Maybe its time to RTFM:
 - [phase2 frontend docs](https://phase2.github.io/frontend-docs/)
 - [twig templates](https://twig.symfony.com/doc/2.x/templates.html)
 - [patternlab docs](http://patternlab.io/docs/)
 - [libsass](http://sass-lang.com/guide)
 
 ... some of them are really **F**ine
-
+## Extras
 ### Compile
 When your done you can make particle vomit a build into `./dist`
 ```sh
