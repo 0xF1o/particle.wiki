@@ -37,8 +37,8 @@ if your changes are not picked up kill the container:
 ```sh
 docker rm -f particle-dev
 ``` 
-And go back 2 steps (to Start particle...).
-If you don't know where to start, RTFM:
+And restart it (go back 2 steps to: _Start particle..._).  
+# If you don't know where to start, RTFM:
 - [phase2 frontend docs](https://phase2.github.io/frontend-docs/)
 - [twig templates](https://twig.symfony.com/doc/2.x/templates.html)
 - [patternlab docs](http://patternlab.io/docs/)
