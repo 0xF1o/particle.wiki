@@ -25,11 +25,11 @@ docker run --rm -it -v $PWD:/src 0xff/particle bash -c 'npm install && npm run s
 This will make your whole project world-writeable and expose a nodejs (eww...) based server on a public port.  
 Make sure you understand the implications!
 ```sh
-docker run -d --name particle-dev -v $PWD:/src -p 10080:8080 0xff/particle bash -c 'chmod -R a+rw /src && npm start'
+docker run -d --name particle-dev -v $PWD:/src -p 8080:8080 0xff/particle bash -c 'chmod -R a+rw /src && npm start'
 ```
 
 ### Have a squiz!
-You may now navigate to http://localhost:10080
+You may now navigate to http://localhost:8080
 
 ### Build!
 something fancy :)  
@@ -57,4 +57,9 @@ from there you can take the html (or twig) files and build something light that 
 ```sh
 docker build -t particle-static -f Dockerfile.static .
 docker run -d -p 10500:80 particle-static
+```
+
+### crap it over to surge.sh (does not seem to work right now...)
+```sh
+docker run --rm -it -v $PWD/dist:/w -w /w node:4-slim sh -c 'npm --no-color i -g surge && surge ; cat ~/.netrc'
 ```
