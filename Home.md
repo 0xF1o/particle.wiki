@@ -1,2 +1,2 @@
-- [Usage](./Usage)
-- [Extras](./Extras)
+- [**Usage**](./Usage)
+- [**Extras**](./Extras)
