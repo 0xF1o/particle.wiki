@@ -65,7 +65,7 @@ Something you can just drop at netlify or similar
 docker exec -it particle-dev sh -c 'cd /src/dist && zip -r ../dist.zip .'
 ```
 
-### push it over to surge.sh (does not seem to work right now...)
+### Crap it onto surge.sh (does not seem to work right now...)
 ```sh
 docker run --rm -it -v $PWD/dist:/w -w /w node:4-slim sh -c 'npm --no-color i -g surge && surge ; cat ~/.netrc'
 ```
