@@ -7,6 +7,11 @@ from there you can take the html (or twig) files and build something light that 
 
 ### Containerize and run static styleguide
 ```sh
+cat >Dockerfile.static <<EOL
+FROM httpd:alpine
+COPY ./dist/ /usr/local/apache2/htdocs
+EXPOSE 80
+EOL
 docker build -t particle-static -f Dockerfile.static .
 docker run -d -p 10500:80 particle-static
 ```
