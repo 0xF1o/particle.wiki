@@ -29,7 +29,7 @@ docker run -d --name particle-dev -v $PWD:/src -p 8080:8080 0xff/particle bash -
 ```
 
 ### Have a squiz!
-You may now navigate to http://localhost:8080
+You may now navigate to http://localhost:8080/pl
 
 ### Build!
 something fancy :)  
