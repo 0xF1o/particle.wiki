@@ -13,7 +13,7 @@ COPY ./dist/ /usr/local/apache2/htdocs
 EXPOSE 80
 EOL
 docker build -t particle-static -f Dockerfile.static .
-docker run -d -p 10500:80 particle-static
+docker run -d -p 10500:80 --name particle-static particle-static
 ```
 
 ### Create zip package
