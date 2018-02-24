@@ -22,10 +22,10 @@ docker run --rm -it -v $PWD:/src 0xff/particle bash -c 'npm install && npm run s
 ```
 
 ### Start particle/patternlab
-This will make your whole project world-writeable and expose a nodejs (eww...) based server on a public port.  
+This will expose a nodejs (eww...) based server on a public port.  
 Make sure you understand the implications!
 ```sh
-docker run -d --name particle-dev -v $PWD:/src -p 8080:8080 0xff/particle bash -c 'chmod -R a+rw /src && npm start'
+docker run -d --name particle-dev -v $PWD:/src -p 8080:8080 0xff/particle bash -c "chown -R $UID /src && npm start"
 ```
 
 ### Have a squiz!
