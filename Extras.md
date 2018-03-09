@@ -24,5 +24,5 @@ docker exec -it particle-dev sh -c 'cd /src/dist && zip -r ../dist.zip .'
 
 ### Crap it onto surge.sh (does not seem to work right now...)
 ```sh
-docker run --rm -it -v $PWD/dist:/w -w /w node:4-slim sh -c 'npm --no-color i -g surge && surge ; cat ~/.netrc'
+docker run --rm -it -v "$PWD/dist:/w" -w /w node:4-slim sh -c 'npm --no-color i -g surge && surge ; cat ~/.netrc'
 ```
