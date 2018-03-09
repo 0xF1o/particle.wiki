@@ -18,14 +18,14 @@ git clone https://github.com/piccaso/particle.git particle && cd $_
 This is only required after a clean checkout or if the dependencies change.  
 It will take some time...
 ```sh
-docker run --rm -it -v $PWD:/src 0xff/particle bash -c 'npm install && npm run setup'
+docker run --rm -it -v "$PWD:/src" 0xff/particle bash -c 'npm install && npm run setup'
 ```
 
 ### Start particle/patternlab
 This will expose a nodejs (eww...) based server on a public port.  
 Make sure you understand the implications!
 ```sh
-docker run -d --name particle-dev -v $PWD:/src -p 8080:8080 0xff/particle bash -c "chown -R $UID /src && npm start"
+docker run -d --name particle-dev -v "$PWD:/src" -p 8080:8080 0xff/particle bash -c "chown -R $UID /src && npm start"
 ```
 
 ### Have a squiz!
